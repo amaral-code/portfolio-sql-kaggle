@@ -1,5 +1,7 @@
 # Portfólio SQL: 3 projetos com datasets do Kaggle (PostgreSQL 16)
 
+[![ci](https://github.com/amaral-code/portfolio-sql-kaggle/actions/workflows/ci.yml/badge.svg)](https://github.com/amaral-code/portfolio-sql-kaggle/actions/workflows/ci.yml)
+
 Três pipelines de dados de ponta a ponta, escritos só em SQL: carga, limpeza, modelagem, testes de qualidade, análises de negócio e performance. Cada um usa um dataset público e conhecido do Kaggle, e cada um mostra um conjunto diferente de competências.
 
 | # | Projeto | Dataset (Kaggle) | Foco principal |
@@ -90,3 +92,11 @@ portfolio-sql-kaggle/
 - Um schema por camada e por projeto (`olist_raw`, `olist_stg`, `olist_dw`, `olist_mart`…). Os 3 projetos convivem no mesmo banco.
 - Cada análise começa com a pergunta de negócio que responde e explica no comentário o *porquê* das decisões menos óbvias.
 - `psql -v ON_ERROR_STOP=1`: qualquer erro interrompe o pipeline.
+
+## Outros projetos SQL
+
+| Projeto | O que mostra |
+|---|---|
+| [ledgerline](https://github.com/amaral-code/ledgerline) | Ledger de partidas dobradas: invariantes no banco (constraint triggers, RLS, idempotência), 20 M postings com `balance_at` p99 < 3 ms, API FastAPI |
+| [sql-pratica-entrevista](https://github.com/amaral-code/sql-pratica-entrevista) | 12 tópicos de SQL para entrevista sênior, com gabarito executável e conferidor de respostas |
+
